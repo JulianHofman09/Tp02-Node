@@ -1,0 +1,13 @@
+{
+  "name": "tp01",
+  "version": "1.0.0",
+  "description": "tp node",
+  "license": "ISC",
+  "author": "julian hofman y damian leibman",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
