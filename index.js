@@ -20,18 +20,35 @@ let alumno2 = new Alumno("ana",87654321)
 console.log(alumno1)
 console.log(alumno2)
 
+
 import fs from "fs"
 
 function copiar(origen, destino){
 
-    // leer archivo
-    const contenido = fs.readFileSync(origen, "utf-8")
 
-    // escribir archivo nuevo
+    let contenido = fs.readFileSync(origen, "utf-8")
+
     fs.writeFileSync(destino, contenido)
 
     console.log("Archivo copiado correctamente")
-
 }
 
-copiar("./entrada.txt","./salida.txt")
+copiar("./entrada.txt", "./salida.txt")
+
+import { parsearUrl } from "./Ej05.js"
+
+let objeto = parsearUrl("http://www.ort.edu.ar:8080/alumnos/index.htm?curso=2022&mes=mayo")
+
+console.log(objeto)
+
+import { parsearUrl2 } from "./Ej06.js"
+
+let objeto2 = parsearUrl2("url incorrecta")
+
+console.log(objeto)
+import { obtenerMoneda } from "./ej07.js"
+
+let moneda = obtenerMoneda("AR")
+
+console.log(moneda)
+

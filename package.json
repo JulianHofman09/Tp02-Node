@@ -9,5 +9,9 @@
   "scripts": {
     "start": "node index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "country-to-currency": "^2.0.2",
+    "currency-codes": "^2.2.0"
   }
 }
